@@ -1,13 +1,13 @@
 "Status","Start Time","Stop Time","Duration in ms","Parent Suite","Suite","Sub Suite","Test Class","Test Method","Name","Description"
-"passed","Sat Dec 12 10:34:45 UTC 2026","Sat Dec 12 10:34:51 UTC 2026","6122","","Search Functionality on Flipkart","","Search for various Samsung mobile models and verify search results","","Search for various Samsung mobile models and verify search results","  As a Flipkart user
+"broken","Fri Dec 18 23:44:55 UTC 2026","Fri Dec 18 23:45:12 UTC 2026","16540","","Search Functionality on Flipkart","","Search for various Samsung mobile models and verify search results","","Search for various Samsung mobile models and verify search results","  As a Flipkart user
   I want to search for Samsung mobile phones
   So that I can view relevant products and their specifications"
-"passed","Sat Dec 12 10:35:01 UTC 2026","Sat Dec 12 10:35:05 UTC 2026","4391","","Search Functionality on Flipkart","","Search for various Vivo mobile models and verify search results","","Search for various Vivo mobile models and verify search results","  As a Flipkart user
-  I want to search for Vivo mobile phones
-  So that I can view relevant products and their specifications"
-"passed","Sat Dec 12 10:34:56 UTC 2026","Sat Dec 12 10:35:01 UTC 2026","4444","","Search Functionality on Flipkart","","Search for various Vivo mobile models and verify search results","","Search for various Vivo mobile models and verify search results","  As a Flipkart user
-  I want to search for Vivo mobile phones
-  So that I can view relevant products and their specifications"
-"passed","Sat Dec 12 10:34:51 UTC 2026","Sat Dec 12 10:34:56 UTC 2026","4977","","Search Functionality on Flipkart","","Search for various Samsung mobile models and verify search results","","Search for various Samsung mobile models and verify search results","  As a Flipkart user
+"passed","Fri Dec 18 23:45:12 UTC 2026","Fri Dec 18 23:45:16 UTC 2026","4251","","Search Functionality on Flipkart","","Search for various Samsung mobile models and verify search results","","Search for various Samsung mobile models and verify search results","  As a Flipkart user
   I want to search for Samsung mobile phones
+  So that I can view relevant products and their specifications"
+"passed","Fri Dec 18 23:45:16 UTC 2026","Fri Dec 18 23:45:21 UTC 2026","4638","","Search Functionality on Flipkart","","Search for various Vivo mobile models and verify search results","","Search for various Vivo mobile models and verify search results","  As a Flipkart user
+  I want to search for Vivo mobile phones
+  So that I can view relevant products and their specifications"
+"passed","Fri Dec 18 23:45:21 UTC 2026","Fri Dec 18 23:45:25 UTC 2026","4189","","Search Functionality on Flipkart","","Search for various Vivo mobile models and verify search results","","Search for various Vivo mobile models and verify search results","  As a Flipkart user
+  I want to search for Vivo mobile phones
   So that I can view relevant products and their specifications"
